@@ -1,0 +1,318 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>My Wishlist | VIORA</title>
+
+    <!-- Common CSS -->
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Wishlist CSS -->
+
+    <link rel="stylesheet" href="css/wishlist.css">
+
+    <!-- Bootstrap Icons -->
+
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+</head>
+
+<body>
+
+    <!-- Announcement Bar -->
+
+    <div class="announcement">
+
+        Free shipping on orders of ₹1,999 or more
+
+    </div>
+
+
+    <!-- Navbar -->
+
+    <nav class="navbar">
+
+        <a href="index.html" class="logo">
+
+            VIORA
+
+        </a>
+
+        <button class="menu-btn"
+                id="menu-btn"
+                aria-label="Toggle menu"
+                aria-expanded="false">
+
+            <i class="bi bi-list"></i>
+
+        </button>
+
+        <div class="nav-links" id="nav-links">
+
+            <a href="index.html">Home</a>
+
+            <a href="products.html">Shop</a>
+
+            <a href="index.html#categories">Categories</a>
+
+            <a href="index.html#featured">Collections</a>
+
+            <a href="#footer">Contact</a>
+
+        </div>
+
+        <div class="nav-icons">
+
+            <a href="products.html" aria-label="Search">
+
+                <i class="bi bi-search"></i>
+
+            </a>
+
+            <a href="wishlist.html"
+               class="wishlist-nav-icon"
+               aria-label="Wishlist">
+
+                <i class="bi bi-heart-fill"></i>
+
+                <span id="wishlist-count">0</span>
+
+            </a>
+
+            <a href="cart.html"
+               class="cart-icon"
+               aria-label="Shopping cart">
+
+                <i class="bi bi-bag"></i>
+
+                <span id="cart-count">0</span>
+
+            </a>
+
+        </div>
+
+    </nav>
+
+
+    <!-- Page Banner -->
+
+    <section class="wishlist-banner">
+
+        <p>KEEP WHAT YOU LOVE</p>
+
+        <h1>My Wishlist</h1>
+
+        <div class="wishlist-breadcrumb">
+
+            <a href="index.html">Home</a>
+
+            <span>/</span>
+
+            <span>Wishlist</span>
+
+        </div>
+
+    </section>
+
+
+    <!-- Main Wishlist Section -->
+
+    <main class="wishlist-container">
+
+
+        <!-- Empty Wishlist -->
+
+        <section class="empty-wishlist"
+                 id="empty-wishlist"
+                 hidden>
+
+            <i class="bi bi-heart"></i>
+
+            <h2>Your wishlist is empty</h2>
+
+            <p>
+
+                Save the products you love and
+                find them here whenever you want.
+
+            </p>
+
+            <a href="products.html"
+               class="explore-btn">
+
+                Explore Collection
+
+            </a>
+
+        </section>
+
+
+        <!-- Wishlist Content -->
+
+        <section id="wishlist-content" hidden>
+
+
+            <!-- Wishlist Heading -->
+
+            <div class="wishlist-heading">
+
+                <div>
+
+                    <h2>Your Favourites</h2>
+
+                    <p id="wishlist-item-count">
+
+                        0 saved products
+
+                    </p>
+
+                </div>
+
+                <div class="wishlist-actions">
+
+                    <button id="move-all-btn">
+
+                        <i class="bi bi-bag"></i>
+
+                        Move All to Cart
+
+                    </button>
+
+                    <button id="clear-wishlist-btn">
+
+                        <i class="bi bi-trash"></i>
+
+                        Clear Wishlist
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- Dynamic Wishlist Products -->
+
+            <div class="wishlist-grid"
+                 id="wishlist-items">
+
+                <!-- Generated using JavaScript -->
+
+            </div>
+
+
+            <!-- Continue Shopping -->
+
+            <div class="wishlist-bottom">
+
+                <a href="products.html">
+
+                    <i class="bi bi-arrow-left"></i>
+
+                    Continue Shopping
+
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+
+    <footer id="footer">
+
+        <div class="footer-grid">
+
+            <div class="footer-about">
+
+                <h2>VIORA</h2>
+
+                <p>Fashion. Beauty. Lifestyle.</p>
+
+                <p>Discover your everyday elegance.</p>
+
+            </div>
+
+            <div>
+
+                <h3>Quick Links</h3>
+
+                <a href="index.html">Home</a>
+
+                <a href="products.html">Shop</a>
+
+                <a href="cart.html">Cart</a>
+
+                <a href="wishlist.html">Wishlist</a>
+
+            </div>
+
+            <div>
+
+                <h3>Collections</h3>
+
+                <a href="products.html?category=womens-dresses">
+                    Women
+                </a>
+
+                <a href="products.html?category=mens-shirts">
+                    Men
+                </a>
+
+                <a href="products.html?category=beauty">
+                    Beauty
+                </a>
+
+            </div>
+
+            <div>
+
+                <h3>Contact Us</h3>
+
+                <p>Kozhikode, Kerala</p>
+
+                <p>contact@viora.example</p>
+
+            </div>
+
+        </div>
+
+        <div class="copyright">
+
+            <p>&copy; 2026 VIORA. All rights reserved.</p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- Toast Notification -->
+
+    <div class="toast" id="toast" role="status">
+
+        <i class="bi bi-check-circle"></i>
+
+        <span id="toast-message"></span>
+
+    </div>
+
+
+    <!-- JavaScript -->
+
+    <script src="js/wishlist.js"></script>
+
+</body>
+
+</html>

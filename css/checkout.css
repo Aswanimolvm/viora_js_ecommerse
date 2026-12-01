@@ -1,0 +1,827 @@
+
+/* =====================================
+   COMMON CHECKOUT STYLES
+===================================== */
+
+[hidden] {
+    display: none !important;
+}
+
+.back-cart {
+    font-size: 14px;
+    color: #89644d;
+}
+
+.back-cart:hover {
+    text-decoration: underline;
+}
+
+
+/* =====================================
+   CHECKOUT BANNER
+===================================== */
+
+.checkout-banner {
+    background-color: #e9ddd1;
+    padding: 55px 20px;
+    text-align: center;
+}
+
+.checkout-banner p {
+    font-size: 12px;
+    letter-spacing: 4px;
+    color: #89644d;
+}
+
+.checkout-banner h1 {
+    font-family: "Playfair Display", serif;
+    font-size: 45px;
+    font-weight: 500;
+    margin: 15px 0;
+}
+
+.checkout-breadcrumb {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    color: #666666;
+    font-size: 14px;
+}
+
+
+/* =====================================
+   CHECKOUT PROGRESS
+===================================== */
+
+.checkout-progress {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 30px 15px;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.progress-step {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+    color: #999999;
+}
+
+.progress-step span {
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background-color: #eeeeee;
+}
+
+.progress-step.active {
+    color: #252525;
+    font-weight: 500;
+}
+
+.progress-step.active span {
+    background-color: #252525;
+    color: white;
+}
+
+.progress-step.completed {
+    color: #39804a;
+}
+
+.progress-step.completed span {
+    background-color: #39804a;
+    color: white;
+}
+
+.progress-line {
+    width: 65px;
+    height: 1px;
+    background-color: #dddddd;
+}
+
+
+/* =====================================
+   CHECKOUT LAYOUT
+===================================== */
+
+.checkout-container {
+    padding: 45px 7%;
+    background-color: #faf8f6;
+    min-height: 550px;
+}
+
+.checkout-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 380px;
+    gap: 30px;
+    align-items: start;
+}
+
+
+/* =====================================
+   CUSTOMER FORM
+===================================== */
+
+.checkout-section {
+    background-color: white;
+    border: 1px solid #eeeeee;
+    padding: 30px;
+    margin-bottom: 25px;
+}
+
+.checkout-section h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 24px;
+    font-weight: 500;
+    margin-bottom: 25px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.checkout-section h2 i {
+    color: #a47c63;
+    margin-right: 8px;
+}
+
+
+/* =====================================
+   FORM GRID
+===================================== */
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.full-width {
+    grid-column: 1 / -1;
+}
+
+.form-group label {
+    font-size: 13px;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+
+/* =====================================
+   INPUT FIELDS
+===================================== */
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #dddddd;
+    background-color: white;
+    outline: none;
+    font-family: inherit;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+    border-color: #a47c63;
+    box-shadow: 0 0 0 2px #a47c6315;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.form-group input[readonly] {
+    background-color: #f5f5f5;
+    color: #777777;
+}
+
+
+/* =====================================
+   VALIDATION ERROR STYLES
+===================================== */
+
+.form-group .invalid {
+    border-color: #c34b59;
+    background-color: #fff8f8;
+}
+
+.form-group .valid {
+    border-color: #39804a;
+}
+
+.error-message {
+    display: block;
+    color: #c34b59;
+    font-size: 12px;
+    line-height: 1.5;
+    margin-top: 6px;
+}
+
+.error-message:empty {
+    display: none;
+}
+
+
+/* =====================================
+   PAYMENT OPTIONS
+===================================== */
+
+.payment-option {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    border: 1px solid #dddddd;
+    padding: 18px;
+    margin-bottom: 15px;
+    cursor: pointer;
+}
+
+.payment-option:hover {
+    border-color: #a47c63;
+}
+
+.payment-option:has(input:checked) {
+    border-color: #a47c63;
+    background-color: #faf6f2;
+}
+
+.payment-option input {
+    accent-color: #a47c63;
+    width: 17px;
+    height: 17px;
+}
+
+.payment-option > i {
+    font-size: 24px;
+    color: #89644d;
+}
+
+.payment-option strong {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.payment-option p {
+    font-size: 12px;
+    color: #777777;
+    margin-top: 5px;
+}
+
+.payment-notice {
+    padding: 12px;
+    background-color: #f7f3ef;
+    color: #89644d;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+
+/* =====================================
+   TERMS AND CONDITIONS
+===================================== */
+
+.terms-box {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-top: 25px;
+    font-size: 13px;
+    color: #666666;
+    line-height: 1.7;
+    cursor: pointer;
+}
+
+.terms-box input {
+    margin-top: 4px;
+    accent-color: #a47c63;
+    flex-shrink: 0;
+}
+
+
+/* =====================================
+   ORDER SUMMARY
+===================================== */
+
+.checkout-summary {
+    background-color: white;
+    border: 1px solid #eeeeee;
+    padding: 25px;
+    position: sticky;
+    top: 100px;
+}
+
+.checkout-summary h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 25px;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+#summary-item-count {
+    color: #777777;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+#checkout-items {
+    max-height: 350px;
+    overflow-y: auto;
+}
+
+
+/* =====================================
+   ORDER PRODUCTS
+===================================== */
+
+.checkout-product {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 18px 0;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.checkout-product-image {
+    position: relative;
+    flex-shrink: 0;
+}
+
+.checkout-product-image img {
+    width: 70px;
+    height: 80px;
+    object-fit: contain;
+    padding: 5px;
+    background-color: #f4f0ec;
+}
+
+.product-quantity {
+    position: absolute;
+    top: -7px;
+    right: -7px;
+    width: 20px;
+    height: 20px;
+    background-color: #a47c63;
+    color: white;
+    border-radius: 50%;
+    font-size: 11px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.checkout-product-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.checkout-product-info h3 {
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.5;
+    margin-bottom: 6px;
+}
+
+.checkout-product-info p {
+    font-size: 12px;
+    color: #777777;
+}
+
+.checkout-product-price {
+    font-size: 14px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+
+/* =====================================
+   COUPON SECTION
+===================================== */
+
+.checkout-coupon {
+    padding: 25px 0;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.checkout-coupon label {
+    display: block;
+    font-size: 13px;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.coupon-input-group {
+    display: flex;
+}
+
+.coupon-input-group input {
+    width: 100%;
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid #dddddd;
+    outline: none;
+}
+
+.coupon-input-group input:focus {
+    border-color: #a47c63;
+}
+
+#apply-coupon-btn {
+    border: none;
+    background-color: #252525;
+    color: white;
+    padding: 12px 18px;
+    cursor: pointer;
+}
+
+#apply-coupon-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.coupon-hint {
+    color: #999999;
+    font-size: 11px;
+    margin-top: 10px;
+}
+
+#coupon-message {
+    font-size: 12px;
+    margin-top: 10px;
+}
+
+.coupon-success {
+    color: #39804a;
+}
+
+.coupon-error {
+    color: #c34b59;
+}
+
+#remove-coupon-btn {
+    border: none;
+    background-color: transparent;
+    color: #c34b59;
+    font-size: 12px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+
+/* =====================================
+   PRICE CALCULATIONS
+===================================== */
+
+.checkout-price-details {
+    padding: 15px 0;
+}
+
+.checkout-summary-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin: 15px 0;
+    font-size: 14px;
+    color: #666666;
+}
+
+.checkout-summary-row span:last-child {
+    color: #252525;
+    font-weight: 500;
+}
+
+.checkout-summary-row .discount-value {
+    color: #39804a;
+}
+
+.checkout-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    border-top: 1px solid #eeeeee;
+    padding: 25px 0;
+}
+
+.checkout-total strong:first-child {
+    font-size: 16px;
+}
+
+#final-total {
+    font-size: 25px;
+}
+
+
+/* =====================================
+   PLACE ORDER BUTTON
+===================================== */
+
+#place-order-btn {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    border: none;
+    padding: 16px;
+    background-color: #252525;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+#place-order-btn:hover {
+    background-color: #a47c63;
+}
+
+#place-order-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.checkout-security {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    margin-top: 20px;
+    font-size: 12px;
+    color: #777777;
+}
+
+
+/* =====================================
+   EMPTY CHECKOUT
+===================================== */
+
+.empty-checkout {
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.empty-checkout > i {
+    font-size: 75px;
+    color: #a47c63;
+}
+
+.empty-checkout h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 30px;
+    margin: 20px 0;
+}
+
+.empty-checkout p {
+    color: #777777;
+    margin-bottom: 25px;
+}
+
+.checkout-link {
+    display: inline-block;
+    padding: 14px 25px;
+    background-color: #252525;
+    color: white;
+    font-size: 14px;
+}
+
+.checkout-link:hover {
+    background-color: #a47c63;
+}
+
+
+/* =====================================
+   ORDER SUCCESS PAGE
+===================================== */
+
+.success-container {
+    min-height: 650px;
+    padding: 60px 20px;
+    background-color: #faf8f6;
+}
+
+.success-card {
+    max-width: 650px;
+    margin: auto;
+    padding: 40px;
+    background-color: white;
+    border: 1px solid #eeeeee;
+    text-align: center;
+}
+
+.success-icon {
+    width: 90px;
+    height: 90px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #e9f5ec;
+    color: #39804a;
+    border-radius: 50%;
+    margin: 0 auto 25px;
+    font-size: 45px;
+}
+
+.success-card h1 {
+    font-family: "Playfair Display", serif;
+    font-size: 35px;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.success-description {
+    color: #777777;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.success-order-details {
+    background-color: #faf8f6;
+    padding: 25px;
+    margin: 30px 0;
+    text-align: left;
+}
+
+.success-order-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 13px 0;
+    border-bottom: 1px solid #eeeeee;
+    font-size: 14px;
+}
+
+.success-order-row:last-child {
+    border-bottom: none;
+}
+
+.success-order-row span {
+    color: #777777;
+}
+
+.success-order-row strong {
+    overflow-wrap: anywhere;
+}
+
+.success-products {
+    text-align: left;
+    margin-bottom: 25px;
+}
+
+.success-products h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.success-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.print-btn {
+    padding: 14px 25px;
+    border: 1px solid #252525;
+    background-color: white;
+    color: #252525;
+    cursor: pointer;
+}
+
+.print-btn:hover {
+    background-color: #f7f3ef;
+}
+
+
+/* =====================================
+   TABLET RESPONSIVE
+===================================== */
+
+@media (max-width: 1100px) {
+
+    .checkout-container {
+        padding: 35px 4%;
+    }
+
+    .checkout-layout {
+        grid-template-columns: minmax(0, 1fr) 330px;
+        gap: 20px;
+    }
+
+    .checkout-section {
+        padding: 20px;
+    }
+
+}
+
+
+/* =====================================
+   MOBILE RESPONSIVE
+===================================== */
+
+@media (max-width: 900px) {
+
+    .checkout-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .checkout-summary {
+        position: static;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .checkout-banner h1 {
+        font-size: 32px;
+    }
+
+    .checkout-progress {
+        gap: 8px;
+    }
+
+    .progress-step {
+        font-size: 10px;
+        gap: 5px;
+    }
+
+    .progress-step span {
+        width: 24px;
+        height: 24px;
+    }
+
+    .progress-line {
+        width: 20px;
+    }
+
+    .checkout-section h2 {
+        font-size: 20px;
+    }
+
+    .checkout-section,
+    .checkout-summary {
+        padding: 18px;
+    }
+
+    .success-card {
+        padding: 25px 18px;
+    }
+
+    .success-card h1 {
+        font-size: 27px;
+    }
+
+    .back-cart {
+        font-size: 12px;
+    }
+
+}
+
+
+/* =====================================
+   PRINT ORDER CONFIRMATION
+===================================== */
+
+@media print {
+
+    .navbar,
+    .announcement,
+    footer,
+    .success-buttons {
+        display: none !important;
+    }
+
+    .success-container {
+        background-color: white;
+        padding: 0;
+        min-height: auto;
+    }
+
+    .success-card {
+        border: none;
+        max-width: 100%;
+    }
+
+}

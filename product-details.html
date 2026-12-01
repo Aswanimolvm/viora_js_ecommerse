@@ -1,0 +1,461 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Product Details | VIORA</title>
+
+    <!-- Common CSS -->
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Product Details CSS -->
+
+    <link rel="stylesheet"
+          href="css/product-details.css">
+
+    <!-- Bootstrap Icons -->
+
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+</head>
+
+<body>
+
+    <!-- Announcement Bar -->
+
+    <div class="announcement">
+
+        Free shipping on orders above ₹1,999
+
+    </div>
+
+
+    <!-- Navbar -->
+
+    <nav class="navbar">
+
+        <a href="index.html" class="logo">
+
+            VIORA
+
+        </a>
+
+        <button class="menu-btn"
+                id="menu-btn"
+                aria-label="Toggle menu"
+                aria-expanded="false">
+
+            <i class="bi bi-list"></i>
+
+        </button>
+
+        <div class="nav-links" id="nav-links">
+
+            <a href="index.html">Home</a>
+
+            <a href="products.html">Shop</a>
+
+            <a href="index.html#categories">Categories</a>
+
+            <a href="index.html#featured">Collections</a>
+
+            <a href="#footer">Contact</a>
+
+        </div>
+
+        <div class="nav-icons">
+
+            <a href="products.html" aria-label="Search">
+
+                <i class="bi bi-search"></i>
+
+            </a>
+
+            <a href="wishlist.html" aria-label="Wishlist">
+
+                <i class="bi bi-heart"></i>
+
+            </a>
+
+            <a href="cart.html"
+               class="cart-icon"
+               aria-label="Shopping cart">
+
+                <i class="bi bi-bag"></i>
+
+                <span id="cart-count">0</span>
+
+            </a>
+
+        </div>
+
+    </nav>
+
+
+    <!-- Main Section -->
+
+    <main class="details-container">
+
+
+        <!-- Breadcrumb -->
+
+        <div class="details-breadcrumb">
+
+            <a href="index.html">Home</a>
+
+            <span>/</span>
+
+            <a href="products.html">Shop</a>
+
+            <span>/</span>
+
+            <span id="breadcrumb-name">
+
+                Product Details
+
+            </span>
+
+        </div>
+
+
+        <!-- Loading -->
+
+        <div class="details-loading" id="loading">
+
+            <div class="spinner"></div>
+
+            <p>Loading product details...</p>
+
+        </div>
+
+
+        <!-- Error Message -->
+
+        <div class="details-error"
+             id="error-message"
+             hidden>
+
+            <i class="bi bi-exclamation-circle"></i>
+
+            <h2>Unable to load product</h2>
+
+            <p id="error-text"></p>
+
+            <a href="products.html"
+               class="primary-btn">
+
+                Back to Shop
+
+            </a>
+
+        </div>
+
+
+        <!-- Product Details -->
+
+        <section class="product-details"
+                 id="product-details"
+                 hidden>
+
+
+            <!-- Left Side - Images -->
+
+            <div class="product-gallery">
+
+                <div class="main-image-container">
+
+                    <img id="main-image"
+                         alt="Product image">
+
+                    <span class="discount-badge"
+                          id="discount-badge">
+
+                    </span>
+
+                </div>
+
+
+                <!-- Thumbnail Images -->
+
+                <div class="thumbnail-container"
+                     id="thumbnail-container">
+
+                    <!-- Generated using JavaScript -->
+
+                </div>
+
+            </div>
+
+
+            <!-- Right Side - Product Information -->
+
+            <div class="details-info">
+
+                <p class="details-category"
+                   id="product-category">
+
+                </p>
+
+                <h1 id="product-name"></h1>
+
+
+                <!-- Rating -->
+
+                <div class="details-rating">
+
+                    <div class="stars" id="stars"></div>
+
+                    <span id="rating-value"></span>
+
+                </div>
+
+
+                <!-- Price -->
+
+                <div class="details-price">
+
+                    <span id="product-price"></span>
+
+                    <span id="old-price"></span>
+
+                    <span id="discount-text"></span>
+
+                </div>
+
+                <p class="tax-text">
+
+                    Inclusive of applicable taxes (demo)
+
+                </p>
+
+
+                <!-- Description -->
+
+                <div class="description-section">
+
+                    <h3>Description</h3>
+
+                    <p id="product-description"></p>
+
+                </div>
+
+
+                <!-- Stock -->
+
+                <div class="stock-section">
+
+                    <p id="stock-status"></p>
+
+                    <span id="stock-count"></span>
+
+                </div>
+
+
+                <!-- Quantity -->
+
+                <div class="quantity-section">
+
+                    <label>Quantity</label>
+
+                    <div class="quantity-box">
+
+                        <button id="decrease-btn"
+                                aria-label="Decrease quantity">
+
+                            −
+
+                        </button>
+
+                        <span id="quantity">1</span>
+
+                        <button id="increase-btn"
+                                aria-label="Increase quantity">
+
+                            +
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Total Price -->
+
+                <div class="total-section">
+
+                    <span>Total Price</span>
+
+                    <strong id="total-price"></strong>
+
+                </div>
+
+
+                <!-- Cart and Wishlist Buttons -->
+
+                <div class="action-buttons">
+
+                    <button id="add-cart-btn">
+
+                        <i class="bi bi-bag"></i>
+
+                        Add to Cart
+
+                    </button>
+
+                    <button id="wishlist-btn"
+                            aria-label="Toggle wishlist"
+                            aria-pressed="false">
+
+                        <i class="bi bi-heart"></i>
+
+                    </button>
+
+                </div>
+
+
+                <!-- Buy Now -->
+
+                <button id="buy-now-btn">
+
+                    Buy Now
+
+                    <i class="bi bi-arrow-right"></i>
+
+                </button>
+
+
+                <!-- Product Information -->
+
+                <div class="extra-information">
+
+                    <p>
+
+                        <i class="bi bi-truck"></i>
+
+                        Free shipping above ₹1,999
+
+                    </p>
+
+                    <p>
+
+                        <i class="bi bi-arrow-repeat"></i>
+
+                        Easy 7-day returns
+
+                    </p>
+
+                    <p>
+
+                        <i class="bi bi-shield-check"></i>
+
+                        Safe shopping experience
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+
+    <footer id="footer">
+
+        <div class="footer-grid">
+
+            <div class="footer-about">
+
+                <h2>VIORA</h2>
+
+                <p>Fashion. Beauty. Lifestyle.</p>
+
+                <p>Discover your everyday elegance.</p>
+
+            </div>
+
+            <div>
+
+                <h3>Quick Links</h3>
+
+                <a href="index.html">Home</a>
+
+                <a href="products.html">Shop</a>
+
+                <a href="cart.html">Cart</a>
+
+                <a href="wishlist.html">Wishlist</a>
+
+            </div>
+
+            <div>
+
+                <h3>Collections</h3>
+
+                <a href="products.html?category=womens-dresses">
+                    Women
+                </a>
+
+                <a href="products.html?category=mens-shirts">
+                    Men
+                </a>
+
+                <a href="products.html?category=beauty">
+                    Beauty
+                </a>
+
+            </div>
+
+            <div>
+
+                <h3>Contact Us</h3>
+
+                <p>Kozhikode, Kerala</p>
+
+                <p>contact@viora.example</p>
+
+            </div>
+
+        </div>
+
+        <div class="copyright">
+
+            <p>&copy; 2026 VIORA. All rights reserved.</p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- Toast Notification -->
+
+    <div class="toast" id="toast" role="status">
+
+        <i class="bi bi-check-circle"></i>
+
+        <span id="toast-message"></span>
+
+    </div>
+
+
+    <!-- JavaScript -->
+
+    <script src="js/api.js"></script>
+
+    <script src="js/product-details.js"></script>
+
+</body>
+
+</html>
